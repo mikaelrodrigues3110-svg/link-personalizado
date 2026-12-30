@@ -1,0 +1,18 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta property="og:title" content="Conteúdo exclusivo">
+<meta property="og:description" content="Acesse para visualizar">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conteúdo exclusivo</title>
+</head>
+<body>
+<p>Abrindo...</p>
+<script>
+window.location.replace("https://www.tiktok.com/d/4/ZS9mynBPJCSCU-wsdFh/");
+</script>
+</body>
+</html>
